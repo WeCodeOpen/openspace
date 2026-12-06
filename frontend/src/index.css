@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#fafafa] text-zinc-900 font-sans antialiased min-h-screen;
+  }
+}
+
+@layer utilities {
+  .animate-snippet-in {
+    animation: snippet-in 320ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+}
+
+@keyframes snippet-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-snippet-in {
+    animation: none;
+  }
+}
+
+/* ---------- Button hover effect ---------- */
+@layer components {
+  .btn-fx {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    transition:
+      transform 250ms cubic-bezier(0.22, 1, 0.36, 1),
+      box-shadow 250ms cubic-bezier(0.22, 1, 0.36, 1),
+      background-color 250ms,
+      border-color 250ms;
+  }
+  /* Diagonal shine that sweeps across on hover */
+  .btn-fx::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    transform: translateX(-120%) skewX(-20deg);
+    transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1);
+    pointer-events: none;
+  }
+  .btn-fx:hover {
+    transform: translateY(-2px);
+  }
+  .btn-fx:hover::after {
+    transform: translateX(120%) skewX(-20deg);
+  }
+  .btn-fx:active {
+    transform: translateY(0) scale(0.97);
+    transition-duration: 100ms;
+  }
+  .btn-fx:focus-visible {
+    outline: 2px solid #0ea5e9;
+    outline-offset: 2px;
+  }
+
+  .btn-fx-dark::after {
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+  }
+  .btn-fx-dark:hover {
+    background-color: #18181b;
+    box-shadow:
+      0 10px 24px -8px rgba(24, 24, 27, 0.55),
+      0 0 0 1px rgba(56, 189, 248, 0.25);
+  }
+
+  .btn-fx-light::after {
+    background: linear-gradient(90deg, transparent, rgba(14, 165, 233, 0.12), transparent);
+  }
+  .btn-fx-light:hover {
+    border-color: #18181b;
+    box-shadow: 0 10px 24px -10px rgba(24, 24, 27, 0.3);
+  }
+}
+
+@layer utilities {
+  .group:hover .group-hover\:animate-wiggle,
+  .animate-wiggle {
+    animation: wiggle 500ms ease-in-out;
+  }
+}
+
+@keyframes wiggle {
+  0%, 100% { transform: rotate(0); }
+  25% { transform: rotate(-14deg) scale(1.1); }
+  50% { transform: rotate(10deg) scale(1.1); }
+  75% { transform: rotate(-6deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn-fx,
+  .btn-fx::after,
+  .btn-fx * {
+    transition: none !important;
+    animation: none !important;
+  }
+  .btn-fx:hover {
+    transform: none;
+  }
+}

@@ -1,0 +1,65 @@
+# openspace
+
+> A free, open-source (Apache-2.0) platform to manage your digital life — productivity, finance, health, and AI, all in one connected space. Tagline: "We code, we build, we ship." Built in public by WeCodeOpen.
+
+- Website: https://openspacemcp.vercel.app/
+- Source code: https://github.com/WeCodeOpen/openspace
+- Organization: https://github.com/WeCodeOpen
+- License: Apache-2.0
+- Status: early development — the areas below describe the planned scope, not finished features.
+
+## What openspace is
+
+openspace is one connected, self-hostable space for the parts of life people usually spread across many apps. You keep ownership of your data, avoid vendor lock-in, and can bring your own AI model through the Model Context Protocol (MCP) instead of being tied to one provider.
+
+## Focus areas
+
+### Productivity (tasks & sprints)
+
+Organize projects, daily tasks, and notes — accessible from the web or directly from your AI assistant.
+
+### Finance (budgets & ledgers)
+
+Track expenses, subscriptions, and cashflow with clear summaries and zero vendor lock-in.
+
+### Health (habits & metrics)
+
+Log sleep, workouts, and wellness streaks in one private space you completely own.
+
+### AI via MCP (model context protocol)
+
+Bring your own model. Plug Antigravity, Claude, ChatGPT, or local agents straight into your life OS.
+
+## For AI agents on the website
+
+The website registers read-only WebMCP tools (W3C draft `modelContext.registerTool`) in supporting browsers:
+
+- `get_project_info` — overview, license and links
+- `get_repo_stats` — live GitHub stars and open issues/PRs
+- `get_contributors` — contributor list with contribution counts
+- `get_faq` — FAQ answers, optionally filtered by keyword
+- `scroll_to_section` — scroll the page to `top`, `features` or `faq`
+
+## FAQ
+
+### Is it free?
+
+Yes. openspace is free and open source under the Apache-2.0 license. You can use it, modify it and self-host it — including for commercial use — with no subscription.
+
+### Can I self-host?
+
+Yes — that is the whole idea. openspace is designed to run on your own server or computer so you keep full ownership of your data. The project is in early development, and setup guides will be published in the GitHub repository as the first release takes shape.
+
+### Which AI models work?
+
+Any AI client that supports the Model Context Protocol (MCP) — such as Claude, ChatGPT, Cursor or Google Antigravity — as well as local agents. You bring your own model; openspace is not tied to any single provider.
+
+### How do I contribute?
+
+Star the repo, open an issue with an idea or a bug, or pick up an issue and send a pull request. Code, design, documentation and testing all count, and everyone is welcome.
+
+## How to get involved
+
+- Star the repository: https://github.com/WeCodeOpen/openspace
+- Open an issue or pick one up: https://github.com/WeCodeOpen/openspace/issues
+- Join the WeCodeOpen organization: https://github.com/WeCodeOpen

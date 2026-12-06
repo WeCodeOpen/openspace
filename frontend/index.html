@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>openspace — Open-source platform to manage your digital life</title>
+    <meta
+      name="description"
+      content="openspace is a free, open-source, self-hostable platform for productivity, finance, health and AI — all in one connected space. Bring your own AI model via MCP. Built by WeCodeOpen."
+    />
+    <meta
+      name="keywords"
+      content="openspace, open source, self-hosted, productivity, personal finance, health tracker, MCP, Model Context Protocol, life OS, WeCodeOpen"
+    />
+    <meta name="author" content="WeCodeOpen" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://openspacemcp.vercel.app/" />
+    <meta name="theme-color" content="#fafafa" />
+
+    <!-- Icons -->
+    <link rel="icon" type="image/png" href="/logo.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- AI / LLM discovery (https://llmstxt.org) -->
+    <link rel="alternate" type="text/markdown" title="llms.txt" href="/llms.txt" />
+    <link rel="alternate" type="text/markdown" title="llms-full.txt" href="/llms-full.txt" />
+
+    <!-- Open Graph (Facebook, LinkedIn, WhatsApp, Slack, Discord) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="openspace" />
+    <meta property="og:url" content="https://openspacemcp.vercel.app/" />
+    <meta property="og:title" content="openspace — We code, we build, we ship." />
+    <meta
+      property="og:description"
+      content="A free, open-source platform for productivity, finance, health and AI — all in one connected space."
+    />
+    <meta property="og:image" content="https://openspacemcp.vercel.app/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="openspace — We code, we build, we ship." />
+    <meta property="og:locale" content="en_US" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="openspace — We code, we build, we ship." />
+    <meta
+      name="twitter:description"
+      content="A free, open-source platform for productivity, finance, health and AI — all in one connected space."
+    />
+    <meta name="twitter:image" content="https://openspacemcp.vercel.app/og-image.png" />
+
+    <!-- Structured data (FAQ structured data is emitted by the FAQ component) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://github.com/WeCodeOpen#org",
+            "name": "WeCodeOpen",
+            "url": "https://github.com/WeCodeOpen",
+            "logo": "https://openspacemcp.vercel.app/logo.png",
+            "sameAs": ["https://github.com/WeCodeOpen"]
+          },
+          {
+            "@type": "WebSite",
+            "name": "openspace",
+            "url": "https://openspacemcp.vercel.app/",
+            "publisher": { "@id": "https://github.com/WeCodeOpen#org" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "openspace",
+            "description": "An open-source platform to manage your digital life — productivity, finance, health, and AI, all in one connected space.",
+            "url": "https://openspacemcp.vercel.app/",
+            "applicationCategory": "ProductivityApplication",
+            "operatingSystem": "Web",
+            "license": "https://www.apache.org/licenses/LICENSE-2.0",
+            "codeRepository": "https://github.com/WeCodeOpen/openspace",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "author": { "@id": "https://github.com/WeCodeOpen#org" }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://api.github.com" crossorigin />
+  </head>
+  <body class="bg-[#fafafa] text-zinc-900 antialiased selection:bg-zinc-900 selection:text-white">
+    <div id="root"></div>
+    <noscript>
+      <main style="max-width: 640px; margin: 64px auto; padding: 0 16px; font-family: system-ui, sans-serif">
+        <h1>openspace — We code, we build, we ship.</h1>
+        <p>
+          An open-source platform to manage your digital life — productivity, finance, health, and
+          AI, all in one connected space.
+        </p>
+        <p><a href="https://github.com/WeCodeOpen/openspace">View openspace on GitHub</a></p>
+      </main>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

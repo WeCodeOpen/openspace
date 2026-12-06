@@ -1,0 +1,13 @@
+{
+  "name": "openspace",
+  "short_name": "openspace",
+  "description": "Open-source platform to manage your digital life — productivity, finance, health and AI.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fafafa",
+  "theme_color": "#fafafa",
+  "icons": [
+    { "src": "/logo.png", "sizes": "120x120", "type": "image/png" },
+    { "src": "/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" }
+  ]
+}
