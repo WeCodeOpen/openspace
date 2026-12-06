@@ -1,0 +1,28 @@
+# openspace
+
+> openspace is a free, open-source (Apache-2.0) platform to manage your digital life — productivity, finance, health, and AI, all in one connected space. It is designed to be self-hosted so people own their data, and to let any MCP-compatible AI client (Claude, ChatGPT, Cursor, Google Antigravity, local agents) work with that data. Built in public by the WeCodeOpen community; currently in early development.
+
+Key facts:
+
+- Website: https://openspacemcp.vercel.app/
+- Source code: https://github.com/WeCodeOpen/openspace
+- Organization: https://github.com/WeCodeOpen (WeCodeOpen)
+- License: Apache-2.0 — free to use, modify, self-host and use commercially
+- Status: early development; features below describe the planned scope
+- In-browser agents: the website exposes read-only WebMCP tools (get_project_info, get_repo_stats, get_contributors, get_faq, scroll_to_section)
+
+## Docs
+
+- [Full overview for LLMs](https://openspacemcp.vercel.app/llms-full.txt): product scope, focus areas and the complete FAQ in one file
+- [README](https://raw.githubusercontent.com/WeCodeOpen/openspace/main/README.md): project introduction from the repository
+- [License](https://raw.githubusercontent.com/WeCodeOpen/openspace/main/LICENSE): Apache License 2.0 text
+
+## Community
+
+- [GitHub repository](https://github.com/WeCodeOpen/openspace): star, open issues, send pull requests
+- [Issues](https://github.com/WeCodeOpen/openspace/issues): bug reports and feature ideas
+- [WeCodeOpen on GitHub](https://github.com/WeCodeOpen): join the team behind openspace
+
+## Optional
+
+- [Contributors](https://github.com/WeCodeOpen/openspace/graphs/contributors): people building openspace
