@@ -1,10 +1,11 @@
-import { useCallback, useState } from 'react';
+import { useCallback, useEffect, useState } from 'react';
 import { CheckSquare, Wallet, HeartPulse, Cpu, ArrowUpRight } from 'lucide-react';
 import { LoadingScreen } from './components/LoadingScreen';
 import { GithubIcon } from './components/GithubIcon';
 import { Contributors } from './components/Contributors';
 import { RepoStats } from './components/RepoStats';
 import { Faq } from './components/Faq';
+import { registerWebMcpTools } from './lib/webmcp';
 
 const ORG_URL = 'https://github.com/WeCodeOpen';
 
@@ -38,6 +39,9 @@ const PILLARS = [
 export function App() {
   const [loading, setLoading] = useState(true);
   const handleLoaderDone = useCallback(() => setLoading(false), []);
+
+  // Expose read-only tools to in-browser AI agents (WebMCP), where supported.
+  useEffect(() => registerWebMcpTools(), []);
 
   return (
     <>
