@@ -43,7 +43,7 @@ const TOOLS: WebMcpTool[] = [
   {
     name: 'get_project_info',
     description:
-      'Get an overview of openspace: what it is, its license, the four focus areas, and links to the website, GitHub repository and WeCodeOpen organization.',
+      'Get an overview of openspace: what it is, its license, its focus areas, and links to the website, GitHub repository and WeCodeOpen organization.',
     inputSchema: { type: 'object', properties: {} },
     annotations: { readOnlyHint: true },
     execute: () =>
@@ -51,10 +51,10 @@ const TOOLS: WebMcpTool[] = [
         name: 'openspace',
         tagline: 'We code, we build, we ship.',
         description:
-          'An open-source platform to manage your digital life — productivity, finance, health, and AI, all in one connected space.',
+          'An open-source platform to manage your digital life — diary, to-do, health, finance, and AI, all in one connected space.',
         status: 'Early development, built in public.',
         license: 'Apache-2.0',
-        areas: ['Productivity', 'Finance', 'Health', 'AI via MCP'],
+        areas: ['Diary', 'To-Do', 'Health', 'Finance', 'AI via MCP'],
         links: { website: SITE_URL, repository: REPO_URL, organization: ORG_URL },
       }),
   },

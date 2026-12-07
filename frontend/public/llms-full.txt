@@ -1,6 +1,6 @@
 # openspace
 
-> A free, open-source (Apache-2.0) platform to manage your digital life — productivity, finance, health, and AI, all in one connected space. Tagline: "We code, we build, we ship." Built in public by WeCodeOpen.
+> A free, open-source (Apache-2.0) platform to manage your digital life — diary, to-do, health, finance, and AI, all in one connected space. Tagline: "We code, we build, we ship." Built in public by WeCodeOpen.
 
 - Website: https://openspacemcp.vercel.app/
 - Source code: https://github.com/WeCodeOpen/openspace
@@ -14,21 +14,25 @@ openspace is one connected, self-hostable space for the parts of life people usu
 
 ## Focus areas
 
-### Productivity (tasks & sprints)
+### Diary (journal & reflections)
 
-Organize projects, daily tasks, and notes — accessible from the web or directly from your AI assistant.
+Capture daily thoughts, moods, and private notes — searchable by you or your AI assistant.
 
-### Finance (budgets & ledgers)
+### To-Do (tasks & sprints)
 
-Track expenses, subscriptions, and cashflow with clear summaries and zero vendor lock-in.
+Organize projects, daily tasks, and checklists — accessible from the web or directly from your AI.
 
 ### Health (habits & metrics)
 
 Log sleep, workouts, and wellness streaks in one private space you completely own.
 
+### Finance (budgets & ledgers)
+
+Track expenses, subscriptions, and cashflow with clear summaries and zero vendor lock-in.
+
 ### AI via MCP (model context protocol)
 
-Bring your own model. Plug Antigravity, Claude, ChatGPT, or local agents straight into your life OS.
+Bring your own model. Plug Antigravity, Claude, ChatGPT, or local agents straight into your diary, to-do, health, and finance data.
 
 ## For AI agents on the website
 

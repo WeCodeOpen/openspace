@@ -1,7 +1,7 @@
 {
   "name": "openspace",
   "short_name": "openspace",
-  "description": "Open-source platform to manage your digital life — productivity, finance, health and AI.",
+  "description": "Open-source platform to manage your digital life — diary, to-do, health, finance and AI.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#fafafa",

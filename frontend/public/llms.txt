@@ -1,6 +1,6 @@
 # openspace
 
-> openspace is a free, open-source (Apache-2.0) platform to manage your digital life — productivity, finance, health, and AI, all in one connected space. It is designed to be self-hosted so people own their data, and to let any MCP-compatible AI client (Claude, ChatGPT, Cursor, Google Antigravity, local agents) work with that data. Built in public by the WeCodeOpen community; currently in early development.
+> openspace is a free, open-source (Apache-2.0) platform to manage your digital life — diary, to-do, health, finance, and AI, all in one connected space. It is designed to be self-hosted so people own their data, and to let any MCP-compatible AI client (Claude, ChatGPT, Cursor, Google Antigravity, local agents) work with that data. Built in public by the WeCodeOpen community; currently in early development.
 
 Key facts:
 

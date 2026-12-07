@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useState } from 'react';
-import { CheckSquare, Wallet, HeartPulse, Cpu, ArrowUpRight } from 'lucide-react';
+import { BookOpen, ListTodo, HeartPulse, Wallet, Cpu, ArrowUpRight } from 'lucide-react';
 import { LoadingScreen } from './components/LoadingScreen';
 import { GithubIcon } from './components/GithubIcon';
 import { Contributors } from './components/Contributors';
@@ -11,16 +11,16 @@ const ORG_URL = 'https://github.com/WeCodeOpen';
 
 const PILLARS = [
   {
-    icon: CheckSquare,
-    title: 'Productivity',
-    tag: 'tasks & sprints',
-    desc: 'Organize projects, daily tasks, and notes—accessible from the web or directly from your AI assistant.',
+    icon: BookOpen,
+    title: 'Diary',
+    tag: 'journal & reflections',
+    desc: 'Capture daily thoughts, moods, and private notes—searchable by you or your AI assistant.',
   },
   {
-    icon: Wallet,
-    title: 'Finance',
-    tag: 'budgets & ledgers',
-    desc: 'Track expenses, subscriptions, and cashflow with clear summaries and zero vendor lock-in.',
+    icon: ListTodo,
+    title: 'To-Do',
+    tag: 'tasks & sprints',
+    desc: 'Organize projects, daily tasks, and checklists—accessible from the web or directly from your AI.',
   },
   {
     icon: HeartPulse,
@@ -29,12 +29,19 @@ const PILLARS = [
     desc: 'Log sleep, workouts, and wellness streaks in one private space you completely own.',
   },
   {
-    icon: Cpu,
-    title: 'AI via MCP',
-    tag: 'model context protocol',
-    desc: 'Bring your own model. Plug Antigravity, Claude, ChatGPT, or local agents straight into your life OS.',
+    icon: Wallet,
+    title: 'Finance',
+    tag: 'budgets & ledgers',
+    desc: 'Track expenses, subscriptions, and cashflow with clear summaries and zero vendor lock-in.',
   },
 ];
+
+const AI_PILLAR = {
+  icon: Cpu,
+  title: 'AI via MCP',
+  tag: 'model context protocol',
+  desc: 'Bring your own model. Plug Antigravity, Claude, ChatGPT, or local agents straight into your diary, to-do, health, and finance data.',
+};
 
 export function App() {
   const [loading, setLoading] = useState(true);
@@ -86,9 +93,10 @@ export function App() {
               </h1>
               <p className="text-base text-zinc-600 max-w-xl leading-relaxed">
                 An open-source platform to manage your digital life —{' '}
-                <strong className="font-semibold text-zinc-900">productivity</strong>,{' '}
-                <strong className="font-semibold text-zinc-900">finance</strong>,{' '}
-                <strong className="font-semibold text-zinc-900">health</strong>, and{' '}
+                <strong className="font-semibold text-zinc-900">diary</strong>,{' '}
+                <strong className="font-semibold text-zinc-900">to-do</strong>,{' '}
+                <strong className="font-semibold text-zinc-900">health</strong>,{' '}
+                <strong className="font-semibold text-zinc-900">finance</strong>, and{' '}
                 <strong className="font-semibold text-zinc-900">AI</strong>, all in one connected
                 space.
               </p>
@@ -128,7 +136,7 @@ export function App() {
           </div>
         </section>
 
-        {/* Four Pillars Grid */}
+        {/* Pillars Grid */}
         <section id="features" className="space-y-6 scroll-mt-24">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-2 pb-4 border-b border-zinc-200">
             <div>
@@ -161,6 +169,21 @@ export function App() {
                 </div>
               );
             })}
+          </div>
+
+          <div className="rounded-2xl border border-zinc-200 bg-white p-5 flex flex-col sm:flex-row sm:items-center justify-between gap-4 hover:border-zinc-300 transition-colors shadow-sm">
+            <div className="flex items-start sm:items-center gap-4">
+              <div className="w-9 h-9 shrink-0 rounded-xl bg-zinc-100 border border-zinc-200 flex items-center justify-center text-zinc-800">
+                <AI_PILLAR.icon className="w-4 h-4" />
+              </div>
+              <div className="space-y-1">
+                <div className="flex items-center gap-2.5">
+                  <h3 className="text-sm font-bold text-zinc-900">{AI_PILLAR.title}</h3>
+                  <span className="text-[10px] font-mono text-zinc-500">{AI_PILLAR.tag}</span>
+                </div>
+                <p className="text-xs text-zinc-600 leading-relaxed">{AI_PILLAR.desc}</p>
+              </div>
+            </div>
           </div>
         </section>
 
